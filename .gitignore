@@ -216,3 +216,45 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =========================
+# Frontend (Expo / React Native / Node.js)
+# =========================
+
+# Node dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+*pnpm-debug.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# React Native
+*.jsbundle
+*.jsbundle.meta
+*.map
+*.patch
+*.jxbout
+
+# Native Android/iOS build artifacts
+android/app/build/
+android/.gradle
+android/.idea
+android/local.properties
+ios/build/
+ios/Pods/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS Specific
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+
